@@ -1,74 +1,152 @@
 {
-  "generated_at": "2026-11-28T03:28:11.678257Z",
+  "generated_at": "2026-12-01T10:07:32.127449Z",
   "signals": {
     "V428": {
       "version": "V428",
-      "date": "2026-11-28",
+      "date": "2026-12-01",
+      "allocation": {
+        "SHV": 1.0
+      },
+      "signal_reason": "\ud83d\uded1 VENDER TODO (STOP) - Ca\u00edda del 14.7%",
+      "asset_details": {
+        "TQQQ": {
+          "price": 50.369998931884766,
+          "price_prev": 48.849998474121094,
+          "sma_fast": 51.96133295694987,
+          "sma_slow": 66.58943450927734,
+          "sma_regime": 65.4124536895752,
+          "rsi2": 79.68750133046096,
+          "momentum": -0.2727404363515633,
+          "is_bull": false,
+          "above_fast": false,
+          "above_slow": false,
+          "above_regime": false
+        },
+        "ETH": {
+          "price": 1663.0745849609375,
+          "price_prev": 1654.6524658203125,
+          "sma_fast": 1705.6497884114583,
+          "sma_slow": 2099.7499584960938,
+          "sma_regime": 2096.9889196777344,
+          "rsi2": 36.46365967593569,
+          "momentum": -0.21976273615453112,
+          "is_bull": false,
+          "above_fast": false,
+          "above_slow": false,
+          "above_regime": false
+        },
+        "BTC": {
+          "price": 59535.66015625,
+          "price_prev": 59959.484375,
+          "sma_fast": 61013.896875,
+          "sma_slow": 72835.918515625,
+          "sma_regime": 71500.98177734375,
+          "rsi2": 60.087624106561506,
+          "momentum": -0.20854602083405382,
+          "is_bull": false,
+          "above_fast": false,
+          "above_slow": false,
+          "above_regime": false
+        },
+        "GLD": {
+          "price": 332.1499938964844,
+          "price_prev": 334.3999938964844,
+          "sma_fast": 345.43466796875,
+          "sma_slow": 368.3838006591797,
+          "sma_regime": 402.57164978027345,
+          "rsi2": 75.54342958552402,
+          "momentum": -0.09881437095801693,
+          "is_bull": false,
+          "above_fast": false,
+          "above_slow": false,
+          "above_regime": false
+        },
+        "SQQQ": {
+          "price": 44.22999954223633,
+          "price_prev": 45.7599983215332,
+          "sma_fast": 46.045999654134114,
+          "sma_slow": 39.595047569274904,
+          "sma_regime": 46.895216379165646,
+          "rsi2": 0.0,
+          "momentum": 0.169177832445355,
+          "is_bull": false,
+          "above_fast": false,
+          "above_slow": true,
+          "above_regime": false
+        }
+      },
+      "bull_assets": [],
+      "data_date": "2026-11-30",
+      "signal_date": "2026-11-30"
+    },
+    "V503": {
+      "version": "V503",
+      "date": "2026-12-01",
       "allocation": {
         "SHV": 1.0
       },
       "signal_reason": "\ud83d\uded1 STOP MODE (Cooldown) - 100% SHV",
       "asset_details": {
         "TQQQ": {
-          "price": 48.849998474121094,
-          "price_prev": 45.279998779296875,
-          "sma_fast": 52.086666361490884,
-          "sma_slow": 67.0320305633545,
-          "sma_regime": 65.40048839569091,
+          "price": 50.369998931884766,
+          "price_prev": 48.849998474121094,
+          "sma_fast": 51.96133295694987,
+          "sma_slow": 66.58943450927734,
+          "sma_regime": 65.4124536895752,
           "rsi2": 79.68750133046096,
-          "momentum": -0.3249032882521453,
+          "momentum": -0.2727404363515633,
           "is_bull": false,
           "above_fast": false,
           "above_slow": false,
           "above_regime": false
         },
         "ETH": {
-          "price": 1687.7418212890625,
-          "price_prev": 1687.7418212890625,
-          "sma_fast": 1767.2653238932292,
-          "sma_slow": 2167.1774975585936,
-          "sma_regime": 2109.627491455078,
-          "rsi2": 81.19906294777223,
-          "momentum": -0.24468126718467198,
+          "price": 1663.0745849609375,
+          "price_prev": 1654.6524658203125,
+          "sma_fast": 1705.6497884114583,
+          "sma_slow": 2099.7499584960938,
+          "sma_regime": 2096.9889196777344,
+          "rsi2": 36.46365967593569,
+          "momentum": -0.21976273615453112,
           "is_bull": false,
           "above_fast": false,
           "above_slow": false,
           "above_regime": false
         },
         "BTC": {
-          "price": 60494.7109375,
-          "price_prev": 60494.7109375,
-          "sma_fast": 63036.72473958333,
-          "sma_slow": 74678.546796875,
-          "sma_regime": 71920.23787109375,
-          "rsi2": 30.111665656047393,
-          "momentum": -0.20341034784712697,
+          "price": 59535.66015625,
+          "price_prev": 59959.484375,
+          "sma_fast": 61013.896875,
+          "sma_slow": 72835.918515625,
+          "sma_regime": 71500.98177734375,
+          "rsi2": 60.087624106561506,
+          "momentum": -0.20854602083405382,
           "is_bull": false,
           "above_fast": false,
           "above_slow": false,
           "above_regime": false
         },
         "GLD": {
-          "price": 334.3999938964844,
-          "price_prev": 327.45001220703125,
-          "sma_fast": 348.1260009765625,
-          "sma_slow": 369.7642010498047,
-          "sma_regime": 403.1678498840332,
-          "rsi2": 20.898692237291485,
-          "momentum": -0.10470941834646386,
+          "price": 332.1499938964844,
+          "price_prev": 334.3999938964844,
+          "sma_fast": 345.43466796875,
+          "sma_slow": 368.3838006591797,
+          "sma_regime": 402.57164978027345,
+          "rsi2": 75.54342958552402,
+          "momentum": -0.09881437095801693,
           "is_bull": false,
           "above_fast": false,
           "above_slow": false,
           "above_regime": false
         },
         "SQQQ": {
-          "price": 45.7599983215332,
-          "price_prev": 49.599998474121094,
-          "sma_fast": 46.27733306884765,
-          "sma_slow": 39.45723903656006,
-          "sma_regime": 47.02591881752014,
-          "rsi2": 19.665248258646116,
-          "momentum": 0.26130098845664995,
+          "price": 44.22999954223633,
+          "price_prev": 45.7599983215332,
+          "sma_fast": 46.045999654134114,
+          "sma_slow": 39.595047569274904,
+          "sma_regime": 46.895216379165646,
+          "rsi2": 0.0,
+          "momentum": 0.169177832445355,
           "is_bull": false,
           "above_fast": false,
           "above_slow": true,
@@ -76,86 +154,8 @@
         }
       },
       "bull_assets": [],
-      "data_date": "2026-11-27",
-      "signal_date": "2026-11-27"
-    },
-    "V503": {
-      "version": "V503",
-      "date": "2026-11-28",
-      "allocation": {
-        "SHV": 1.0
-      },
-      "signal_reason": "\ud83d\uded1 VENDER TODO (STOP) - Ca\u00edda del 28.0%",
-      "asset_details": {
-        "TQQQ": {
-          "price": 48.849998474121094,
-          "price_prev": 45.279998779296875,
-          "sma_fast": 52.086666361490884,
-          "sma_slow": 67.0320305633545,
-          "sma_regime": 65.40048839569091,
-          "rsi2": 79.68750133046096,
-          "momentum": -0.3249032882521453,
-          "is_bull": false,
-          "above_fast": false,
-          "above_slow": false,
-          "above_regime": false
-        },
-        "ETH": {
-          "price": 1687.7418212890625,
-          "price_prev": 1687.7418212890625,
-          "sma_fast": 1767.2653238932292,
-          "sma_slow": 2167.1774975585936,
-          "sma_regime": 2109.627491455078,
-          "rsi2": 81.19906294777223,
-          "momentum": -0.24468126718467198,
-          "is_bull": false,
-          "above_fast": false,
-          "above_slow": false,
-          "above_regime": false
-        },
-        "BTC": {
-          "price": 60494.7109375,
-          "price_prev": 60494.7109375,
-          "sma_fast": 63036.72473958333,
-          "sma_slow": 74678.546796875,
-          "sma_regime": 71920.23787109375,
-          "rsi2": 30.111665656047393,
-          "momentum": -0.20341034784712697,
-          "is_bull": false,
-          "above_fast": false,
-          "above_slow": false,
-          "above_regime": false
-        },
-        "GLD": {
-          "price": 334.3999938964844,
-          "price_prev": 327.45001220703125,
-          "sma_fast": 348.1260009765625,
-          "sma_slow": 369.7642010498047,
-          "sma_regime": 403.1678498840332,
-          "rsi2": 20.898692237291485,
-          "momentum": -0.10470941834646386,
-          "is_bull": false,
-          "above_fast": false,
-          "above_slow": false,
-          "above_regime": false
-        },
-        "SQQQ": {
-          "price": 45.7599983215332,
-          "price_prev": 49.599998474121094,
-          "sma_fast": 46.27733306884765,
-          "sma_slow": 39.45723903656006,
-          "sma_regime": 47.025918798446654,
-          "rsi2": 19.665248258646116,
-          "momentum": 0.26130098845664995,
-          "is_bull": false,
-          "above_fast": false,
-          "above_slow": true,
-          "above_regime": false
-        }
-      },
-      "bull_assets": [],
-      "data_date": "2026-11-27",
-      "signal_date": "2026-11-27"
+      "data_date": "2026-11-30",
+      "signal_date": "2026-11-30"
     }
   }
 }
