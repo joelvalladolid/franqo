@@ -10,7 +10,7 @@
       "peak_nav": 113658.10559937061,
       "drawdown": NaN,
       "total_return": NaN,
-      "total_trades": 77,
+      "total_trades": 78,
       "history": [
         {
           "date": "2026-06-25",
@@ -1010,6 +1010,14 @@
             "SHV": 1.0
           },
           "return": NaN
+        },
+        {
+          "date": "2026-12-12",
+          "nav": NaN,
+          "weights": {
+            "SHV": 1.0
+          },
+          "return": NaN
         }
       ],
       "trade_log": [
@@ -1628,13 +1636,21 @@
           "to": "SHV:100%",
           "signal": "Vender posiciones actuales y COMPRAR EXACTAMENTE: SHV:100%",
           "nav": NaN
+        },
+        {
+          "date": "2026-12-12 11:24 UTC",
+          "action": "\ud83d\udd04 COMPRAR / VENDER",
+          "from": "",
+          "to": "SHV:100%",
+          "signal": "Vender posiciones actuales y COMPRAR EXACTAMENTE: SHV:100%",
+          "nav": NaN
         }
       ],
       "current_allocation": {
         "SHV": 1.0
       },
-      "signal_reason": "\ud83d\uded1 VENDER TODO (STOP) - Ca\u00edda del 15.3%",
-      "last_updated": "2026-12-11T11:04:38.851213Z",
+      "signal_reason": "\ud83d\uded1 STOP MODE (Cooldown) - 100% SHV",
+      "last_updated": "2026-12-12T11:24:58.645124Z",
       "action_required": true
     },
     "V503": {
@@ -1643,17 +1659,17 @@
       "positions": {
         "SQQQ": {
           "shares": NaN,
-          "avg_cost": 49.20000076293945,
-          "current_price": 49.20000076293945,
+          "avg_cost": 47.459999084472656,
+          "current_price": 47.459999084472656,
           "value": NaN,
-          "weight": 0.90761061344086
+          "weight": 0.9069765962304366
         }
       },
       "nav": NaN,
       "peak_nav": 27991140629.9457,
       "drawdown": NaN,
       "total_return": NaN,
-      "total_trades": 103,
+      "total_trades": 104,
       "history": [
         {
           "date": "2026-06-25",
@@ -2661,6 +2677,14 @@
             "SQQQ": 0.90761061344086
           },
           "return": NaN
+        },
+        {
+          "date": "2026-12-12",
+          "nav": NaN,
+          "weights": {
+            "SQQQ": 0.9069765962304366
+          },
+          "return": NaN
         }
       ],
       "trade_log": [
@@ -3487,13 +3511,21 @@
           "to": "SQQQ:91%",
           "signal": "Vender posiciones actuales y COMPRAR EXACTAMENTE: SQQQ:91%",
           "nav": NaN
+        },
+        {
+          "date": "2026-12-12 11:24 UTC",
+          "action": "\ud83d\udd04 COMPRAR / VENDER",
+          "from": "",
+          "to": "SQQQ:91%",
+          "signal": "Vender posiciones actuales y COMPRAR EXACTAMENTE: SQQQ:91%",
+          "nav": NaN
         }
       ],
       "current_allocation": {
-        "SQQQ": 0.90761061344086
+        "SQQQ": 0.9069765962304366
       },
       "signal_reason": "\ud83d\udc3b BEAR MARKET \u2014 SQQQ (Lev: 0.91x)",
-      "last_updated": "2026-12-11T11:04:39.101701Z",
+      "last_updated": "2026-12-12T11:24:58.959618Z",
       "action_required": true
     }
   }
