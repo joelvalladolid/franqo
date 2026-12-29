@@ -5,12 +5,20 @@
     "V428": {
       "version": "V428",
       "cash": NaN,
-      "positions": {},
+      "positions": {
+        "ETH": {
+          "shares": NaN,
+          "avg_cost": 1581.4200439453125,
+          "current_price": 1581.4200439453125,
+          "value": NaN,
+          "weight": 0.25
+        }
+      },
       "nav": NaN,
       "peak_nav": 113658.10559937061,
       "drawdown": NaN,
       "total_return": NaN,
-      "total_trades": 88,
+      "total_trades": 89,
       "history": [
         {
           "date": "2026-06-25",
@@ -1099,6 +1107,15 @@
             "SHV": 1.0
           },
           "return": NaN
+        },
+        {
+          "date": "2026-12-29",
+          "nav": NaN,
+          "weights": {
+            "ETH": 0.25,
+            "SHV": 0.75
+          },
+          "return": NaN
         }
       ],
       "trade_log": [
@@ -1805,24 +1822,41 @@
           "to": "SHV:100%",
           "signal": "Vender posiciones actuales y COMPRAR EXACTAMENTE: SHV:100%",
           "nav": NaN
+        },
+        {
+          "date": "2026-12-29 03:56 UTC",
+          "action": "\ud83d\udd04 COMPRAR / VENDER",
+          "from": "",
+          "to": "ETH:25%, SHV:75%",
+          "signal": "Vender posiciones actuales y COMPRAR EXACTAMENTE: ETH:25%, SHV:75%",
+          "nav": NaN
         }
       ],
       "current_allocation": {
-        "SHV": 1.0
+        "ETH": 0.25,
+        "SHV": 0.75
       },
-      "signal_reason": "\ud83d\udcb0 CASH \u2014 100% SHV (no trend, no MR)",
-      "last_updated": "2026-12-26T01:33:09.583787Z",
+      "signal_reason": "\ud83c\udfaf MR OVERLAY \u2014 RSI(2) oversold on ETH (Lev: 1.00x)",
+      "last_updated": "2026-12-29T03:56:21.889230Z",
       "action_required": true
     },
     "V503": {
       "version": "V503",
       "cash": NaN,
-      "positions": {},
+      "positions": {
+        "ETH": {
+          "shares": NaN,
+          "avg_cost": 1581.4200439453125,
+          "current_price": 1581.4200439453125,
+          "value": NaN,
+          "weight": 0.75
+        }
+      },
       "nav": NaN,
       "peak_nav": 27991140629.9457,
       "drawdown": NaN,
       "total_return": NaN,
-      "total_trades": 114,
+      "total_trades": 115,
       "history": [
         {
           "date": "2026-06-25",
@@ -2918,6 +2952,15 @@
             "SHV": 1.0
           },
           "return": NaN
+        },
+        {
+          "date": "2026-12-29",
+          "nav": NaN,
+          "weights": {
+            "ETH": 0.75,
+            "SHV": 0.25
+          },
+          "return": NaN
         }
       ],
       "trade_log": [
@@ -3832,13 +3875,22 @@
           "to": "SHV:100%",
           "signal": "Vender posiciones actuales y COMPRAR EXACTAMENTE: SHV:100%",
           "nav": NaN
+        },
+        {
+          "date": "2026-12-29 03:56 UTC",
+          "action": "\ud83d\udd04 COMPRAR / VENDER",
+          "from": "",
+          "to": "ETH:75%, SHV:25%",
+          "signal": "Vender posiciones actuales y COMPRAR EXACTAMENTE: ETH:75%, SHV:25%",
+          "nav": NaN
         }
       ],
       "current_allocation": {
-        "SHV": 1.0
+        "ETH": 0.75,
+        "SHV": 0.25
       },
-      "signal_reason": "\ud83d\uded1 STOP MODE (Cooldown) - 100% SHV",
-      "last_updated": "2026-12-26T01:33:10.080725Z",
+      "signal_reason": "\ud83c\udfaf MR OVERLAY \u2014 RSI(2) oversold on ETH (Lev: 1.00x)",
+      "last_updated": "2026-12-29T03:56:22.772059Z",
       "action_required": true
     }
   }
