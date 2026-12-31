@@ -6,10 +6,10 @@
       "version": "V428",
       "cash": NaN,
       "positions": {
-        "ETH": {
+        "TQQQ": {
           "shares": NaN,
-          "avg_cost": 1539.9200439453125,
-          "current_price": 1539.9200439453125,
+          "avg_cost": NaN,
+          "current_price": NaN,
           "value": NaN,
           "weight": 0.25
         }
@@ -18,7 +18,7 @@
       "peak_nav": 113658.10559937061,
       "drawdown": NaN,
       "total_return": NaN,
-      "total_trades": 90,
+      "total_trades": 91,
       "history": [
         {
           "date": "2026-06-25",
@@ -1125,6 +1125,15 @@
             "SHV": 0.75
           },
           "return": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "nav": NaN,
+          "weights": {
+            "TQQQ": 0.25,
+            "SHV": 0.75
+          },
+          "return": NaN
         }
       ],
       "trade_log": [
@@ -1847,24 +1856,32 @@
           "to": "ETH:25%, SHV:75%",
           "signal": "Vender posiciones actuales y COMPRAR EXACTAMENTE: ETH:25%, SHV:75%",
           "nav": NaN
+        },
+        {
+          "date": "2026-12-31 01:52 UTC",
+          "action": "\ud83d\udd04 COMPRAR / VENDER",
+          "from": "",
+          "to": "TQQQ:25%, SHV:75%",
+          "signal": "Vender posiciones actuales y COMPRAR EXACTAMENTE: TQQQ:25%, SHV:75%",
+          "nav": NaN
         }
       ],
       "current_allocation": {
-        "ETH": 0.25,
+        "TQQQ": 0.25,
         "SHV": 0.75
       },
-      "signal_reason": "\ud83c\udfaf MR OVERLAY \u2014 RSI(2) oversold on ETH (Lev: 1.00x)",
-      "last_updated": "2026-12-30T02:06:28.687739Z",
+      "signal_reason": "\ud83c\udfaf MR OVERLAY \u2014 RSI(2) oversold on TQQQ (Lev: 1.00x)",
+      "last_updated": "2026-12-31T01:52:38.178426Z",
       "action_required": true
     },
     "V503": {
       "version": "V503",
       "cash": NaN,
       "positions": {
-        "ETH": {
+        "TQQQ": {
           "shares": NaN,
-          "avg_cost": 1539.9200439453125,
-          "current_price": 1539.9200439453125,
+          "avg_cost": NaN,
+          "current_price": NaN,
           "value": NaN,
           "weight": 0.75
         }
@@ -1873,7 +1890,7 @@
       "peak_nav": 27991140629.9457,
       "drawdown": NaN,
       "total_return": NaN,
-      "total_trades": 116,
+      "total_trades": 117,
       "history": [
         {
           "date": "2026-06-25",
@@ -2987,6 +3004,15 @@
             "SHV": 0.25
           },
           "return": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "nav": NaN,
+          "weights": {
+            "TQQQ": 0.75,
+            "SHV": 0.25
+          },
+          "return": NaN
         }
       ],
       "trade_log": [
@@ -3917,14 +3943,22 @@
           "to": "ETH:75%, SHV:25%",
           "signal": "Vender posiciones actuales y COMPRAR EXACTAMENTE: ETH:75%, SHV:25%",
           "nav": NaN
+        },
+        {
+          "date": "2026-12-31 01:52 UTC",
+          "action": "\ud83d\udd04 COMPRAR / VENDER",
+          "from": "",
+          "to": "TQQQ:75%, SHV:25%",
+          "signal": "Vender posiciones actuales y COMPRAR EXACTAMENTE: TQQQ:75%, SHV:25%",
+          "nav": NaN
         }
       ],
       "current_allocation": {
-        "ETH": 0.75,
+        "TQQQ": 0.75,
         "SHV": 0.25
       },
-      "signal_reason": "\ud83c\udfaf MR OVERLAY \u2014 RSI(2) oversold on ETH (Lev: 1.00x)",
-      "last_updated": "2026-12-30T02:06:29.598550Z",
+      "signal_reason": "\ud83c\udfaf MR OVERLAY \u2014 RSI(2) oversold on TQQQ (Lev: 1.00x)",
+      "last_updated": "2026-12-31T01:52:39.679299Z",
       "action_required": true
     }
   }
