@@ -18,7 +18,7 @@
       "peak_nav": 113658.10559937061,
       "drawdown": NaN,
       "total_return": NaN,
-      "total_trades": 91,
+      "total_trades": 92,
       "history": [
         {
           "date": "2026-06-25",
@@ -1134,6 +1134,15 @@
             "SHV": 0.75
           },
           "return": NaN
+        },
+        {
+          "date": "2027-01-01",
+          "nav": NaN,
+          "weights": {
+            "TQQQ": 0.25,
+            "SHV": 0.75
+          },
+          "return": NaN
         }
       ],
       "trade_log": [
@@ -1864,6 +1873,14 @@
           "to": "TQQQ:25%, SHV:75%",
           "signal": "Vender posiciones actuales y COMPRAR EXACTAMENTE: TQQQ:25%, SHV:75%",
           "nav": NaN
+        },
+        {
+          "date": "2027-01-01 02:02 UTC",
+          "action": "\ud83d\udd04 COMPRAR / VENDER",
+          "from": "",
+          "to": "TQQQ:25%, SHV:75%",
+          "signal": "Vender posiciones actuales y COMPRAR EXACTAMENTE: TQQQ:25%, SHV:75%",
+          "nav": NaN
         }
       ],
       "current_allocation": {
@@ -1871,7 +1888,7 @@
         "SHV": 0.75
       },
       "signal_reason": "\ud83c\udfaf MR OVERLAY \u2014 RSI(2) oversold on TQQQ (Lev: 1.00x)",
-      "last_updated": "2026-12-31T01:52:38.178426Z",
+      "last_updated": "2027-01-01T02:02:46.547173Z",
       "action_required": true
     },
     "V503": {
@@ -1890,7 +1907,7 @@
       "peak_nav": 27991140629.9457,
       "drawdown": NaN,
       "total_return": NaN,
-      "total_trades": 117,
+      "total_trades": 118,
       "history": [
         {
           "date": "2026-06-25",
@@ -3013,6 +3030,15 @@
             "SHV": 0.25
           },
           "return": NaN
+        },
+        {
+          "date": "2027-01-01",
+          "nav": NaN,
+          "weights": {
+            "TQQQ": 0.75,
+            "SHV": 0.25
+          },
+          "return": NaN
         }
       ],
       "trade_log": [
@@ -3951,6 +3977,14 @@
           "to": "TQQQ:75%, SHV:25%",
           "signal": "Vender posiciones actuales y COMPRAR EXACTAMENTE: TQQQ:75%, SHV:25%",
           "nav": NaN
+        },
+        {
+          "date": "2027-01-01 02:02 UTC",
+          "action": "\ud83d\udd04 COMPRAR / VENDER",
+          "from": "",
+          "to": "TQQQ:75%, SHV:25%",
+          "signal": "Vender posiciones actuales y COMPRAR EXACTAMENTE: TQQQ:75%, SHV:25%",
+          "nav": NaN
         }
       ],
       "current_allocation": {
@@ -3958,7 +3992,7 @@
         "SHV": 0.25
       },
       "signal_reason": "\ud83c\udfaf MR OVERLAY \u2014 RSI(2) oversold on TQQQ (Lev: 1.00x)",
-      "last_updated": "2026-12-31T01:52:39.679299Z",
+      "last_updated": "2027-01-01T02:02:47.732073Z",
       "action_required": true
     }
   }
